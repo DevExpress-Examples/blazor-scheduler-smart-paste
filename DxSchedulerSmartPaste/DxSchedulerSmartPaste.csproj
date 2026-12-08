@@ -8,7 +8,6 @@
   <ItemGroup>
     <PackageReference Include="DevExpress.Blazor" Version="26.1.*" />
     <PackageReference Include="DevExpress.AIIntegration.Blazor" Version="26.1.*" />
-    <PackageReference Include="DevExpress.AIIntegration.OpenAI" Version="26.1.*" />
     
     <PackageReference Include="Azure.AI.OpenAI" Version="2.3.0-beta.2" />
     
